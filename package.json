@@ -1,0 +1,23 @@
+{
+  "name": "hello-punjab-server",
+  "version": "1.0.0",
+  "description": "A simple static file server that displays 'Hello Punjab' via a single HTML page.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"No tests defined yet\" && exit 0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/example/hello-punjab-server"
+  },
+  "keywords": [
+    "hello-punjab",
+    "static",
+    "html"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
